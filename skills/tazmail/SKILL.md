@@ -123,3 +123,5 @@ curl -s https://api.tazmail.cc/.well-known/tazmail.json   # endpoints + install 
 curl -s https://api.tazmail.cc/llms.txt                   # this manual, plain text
 curl -s https://api.tazmail.cc/openapi.json               # full API spec
 ```
+
+Install this skill into another agent: `npx skills add mudkick/tazmail-skills --skill tazmail`
